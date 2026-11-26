@@ -107,3 +107,19 @@ main h3{font-size:1.02rem;margin:1.8rem 0 .7rem;padding-top:1rem;border-top:1px 
  td,th{padding:.55rem .5rem}
  .row>select,.row>button{flex:1 1 45%}
 }
+
+/* ===== デッキ：画像を小さめに、枚数の増減ボタン ===== */
+.dgrid{grid-template-columns:repeat(auto-fill,minmax(112px,140px));justify-content:start}
+.tn{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:.78rem}
+.step{display:flex;align-items:center;justify-content:space-between;gap:.3rem;width:100%}
+.step b{min-width:1.6rem;text-align:center;font-size:1.05rem}
+.step button{flex:0 0 38px;min-height:36px!important;padding:0!important;font-size:1.15rem!important;line-height:1}
+.tact .step{flex:1 1 100%}
+td .step{display:inline-flex;width:auto;margin-right:.4rem}
+@media(max-width:700px){
+ .dgrid{grid-template-columns:repeat(auto-fill,minmax(80px,1fr));gap:.4rem}
+ .dgrid.ed{grid-template-columns:repeat(auto-fill,minmax(104px,1fr))}
+ .bdg{font-size:.8rem;padding:.02rem .4rem}
+ .tcap{font-size:.7rem}.tile{padding:.25rem}.tn{font-size:.72rem}
+ .tile .tact button{font-size:.7rem!important}
+}
