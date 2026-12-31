@@ -123,3 +123,5 @@ td .step{display:inline-flex;width:auto;margin-right:.4rem}
  .tcap{font-size:.7rem}.tile{padding:.25rem}.tn{font-size:.72rem}
  .tile .tact button{font-size:.7rem!important}
 }
+
+.dsum{background:var(--sf);border:1px solid var(--ln);border-left:6px solid var(--ac);border-radius:8px;padding:.7rem .9rem;margin:.2rem 0 .9rem;font-size:1.02rem}
